@@ -1,1 +1,6 @@
 *.venv/
+*__pycache__/
+*mlflow.db
+*mlruns/
+*.dvc/
+*genia_services_csv_german_credit_risk_v1.0.0_training_20260214/
